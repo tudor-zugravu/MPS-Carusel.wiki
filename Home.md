@@ -26,3 +26,6 @@ Heroku: https://devcenter.heroku.com/articles/deploying-nodejs
 Solutia software actuala a fost proiectata dupa pattern-ul MVC. Diagrama de arhitectura de mai jos descrie componentele arhitecturii aplicatiei (module) si conexiunile dintre acestea.  
 
 ![architecture](https://github.com/tudor-zugravu/MPS-Carusel/blob/master/docs/img/architecture.png?raw=true)
+
+## Gantt
+![gantt](https://github.com/tudor-zugravu/MPS-Carusel/blob/master/docs/img/gantt.png?raw=true)
